@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aegolius: Dictionary &amp; Quiz — Support &amp; Privacy Policy</title>
+  <meta name="description" content="Official support, FAQ, subscription guide, and privacy policy for Aegolius: Dictionary &amp; Quiz for iOS." />
+  <style>
+    :root {
+      --bg: #090A0E;
+      --surface: #13141C;
+      --surface-elevated: #1A1C26;
+      --gold: #F2CE82;
+      --gold-deep: #C69A4B;
+      --text: #F2ECE1;
+      --muted: #BDB3A4;
+      --border: rgba(242, 206, 130, 0.22);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(ellipse 80% 40% at 50% 0%, rgba(198, 154, 75, 0.16), transparent 65%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 20px 80px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 14px 18px;
+      margin-bottom: 34px;
+      background: rgba(19, 20, 28, 0.85);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 12px;
+      z-index: 10;
+    }
+
+    .brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 700;
+      font-size: 1.08rem;
+      letter-spacing: 0.04em;
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: color 0.18s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      text-align: center;
+      padding: 28px 22px 34px;
+      margin-bottom: 30px;
+      background: linear-gradient(160deg, rgba(34, 27, 19, 0.72), rgba(19, 20, 28, 0.94));
+      border: 1px solid var(--border);
+      border-radius: 22px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #F5DA9A, #C69A4B);
+      color: #16110A;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.8rem, 4vw, 2.45rem);
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.2;
+    }
+
+    .hero p {
+      margin: 0 auto;
+      max-width: 600px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .pill {
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle);
+      color: #E7D9BE;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    section {
+      margin-top: 34px;
+      scroll-margin-top: 130px;
+    }
+
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.5rem;
+      color: var(--gold);
+      margin: 0 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.1rem;
+      color: #FFFFFF;
+    }
+
+    .card p, .card li {
+      margin: 0;
+      color: #D5CBB9;
+      font-size: 0.95rem;
+    }
+
+    .card p + p, .card ul + p {
+      margin-top: 10px;
+    }
+
+    .card ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+
+    .card li + li {
+      margin-top: 6px;
+    }
+
+    .cta-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background: linear-gradient(145deg, #1E1912, #14151D);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #FFF0BE, #C69A4B);
+      color: #16110A;
+      font-weight: 800;
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+
+    a.inline {
+      color: var(--gold);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .meta-note {
+      font-size: 0.84rem;
+      color: #9C9283;
+      margin-top: 8px;
+    }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border-subtle);
+      text-align: center;
+      color: #8F877A;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a class="brand" href="#">AEGOLIUS</a>
+      <div class="nav-links">
+        <a href="#support">Support</a>
+        <a href="#faq">FAQ</a>
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="badge">iOS · Works Offline · Ad-Free</div>
+      <h1>Aegolius: Dictionary &amp; Quiz</h1>
+      <p>
+        An offline illuminated lexicon, world history reference, scholarly library, and interactive
+        historical atlas crafted for lifelong learners.
+      </p>
+      <div class="pill-row">
+        <span class="pill">30 Illuminated Houses</span>
+        <span class="pill">894,000+ Offline Entries</span>
+        <span class="pill">History+ &amp; 18 Quiz Decks</span>
+        <span class="pill">160 Scholar Dossiers</span>
+        <span class="pill">800-Landmark History Map</span>
+      </div>
+    </header>
+
+    <!-- SUPPORT SECTION -->
+    <section id="support">
+      <h2>Support &amp; Contact</h2>
+      <div class="cta-box">
+        <div>
+          <strong style="color:#FFF; font-size:1.05rem;">Need help with Aegolius?</strong>
+          <p style="margin:4px 0 0; color:#C8BFA9; font-size:0.92rem;">
+            Questions about subscriptions, restoring purchases, accessibility, or study data? We typically reply within 24–48 hours.
+          </p>
+        </div>
+        <a class="btn" href="mailto:aegoliusoffice@gmail.com?subject=Aegolius%20iOS%20Support">Email Support</a>
+      </div>
+      <p class="meta-note">
+        Direct Support Email: <a class="inline" href="mailto:aegoliusoffice@gmail.com">aegoliusoffice@gmail.com</a> &middot; App Version: 1.0 (iOS 17.0+)
+      </p>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section id="faq">
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="card">
+        <h3>Does Aegolius work without an internet connection?</h3>
+        <p>
+          Yes. All 30 Illuminated Houses, 894,000+ lexicon entries, Everyday Action Words, History+
+          Flagship reference editions, 18 Visual Quiz decks, 160 Scholar dossiers, 79 interactive
+          equations, the 800-landmark World History Map, and the Refillable Leather Journal are bundled
+          directly inside the app for instant offline study. Internet access is only needed for App Store
+          billing, for live Wikipedia articles in History+ and Scholar, and for the map images of the World
+          History Map, which come from Apple Maps.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>How do I restore my subscription on a new iPhone?</h3>
+        <p>
+          Open <strong>Aegolius &rarr; Account &rarr; Settings &rarr; Aegolius Pro</strong>
+          (or tap <strong>Restore Purchases</strong> on the subscription screen). Ensure you are signed
+          into the same Apple Account used for the original purchase.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>How do I manage or cancel my subscription or 7-day free trial?</h3>
+        <p>
+          Subscriptions are billed and managed directly by Apple. In Aegolius, open
+          <strong>Account &rarr; Settings &rarr; Aegolius Pro</strong> and tap <strong>Manage Subscription</strong>,
+          or open your iPhone's <strong>Settings &rarr; [Your Name] &rarr; Subscriptions &rarr; Aegolius</strong>, to change
+          plans or cancel anytime at least 24 hours before the current period or trial ends.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>How does the Daily Study Goal timer work?</h3>
+        <p>
+          In <strong>Account &rarr; Settings &rarr; Study &amp; Audio</strong>, choose your preferred study limit (5 to 120
+          minutes) or turn the timer off entirely. When your daily session finishes, Aegolius displays a
+          gentle check-in where you can pause for the day, tap <strong>Continue for today</strong>, or
+          adjust your limit.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>How do I switch between US and British pronunciation audio?</h3>
+        <p>
+          Go to <strong>Account &rarr; Settings &rarr; Study &amp; Audio</strong> to switch between American
+          English and British English voices, and to set the speech speed to 0.85&times;, 1.0&times;, or 1.15&times;.
+          Everyday Action Words also has a 0.6&times; slow playback button.
+        </p>
+      </div>
+    </section>
+
+    <!-- PRIVACY POLICY SECTION -->
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <p class="meta-note" style="margin-bottom: 14px;">Effective Date: December 2026 &middot; Applies to Aegolius: Dictionary &amp; Quiz (iOS &amp; Widget Extension)</p>
+
+      <div class="card">
+        <h3>1. Private by Design</h3>
+        <p>
+          Aegolius: Dictionary &amp; Quiz stores your vocabulary progress, bookmarks, playlists, Leather
+          Journal entries, study streaks, XP trophies, and custom profile photo strictly on your device.
+          We do not collect personal data on external servers, we do not sell or share your information,
+          we do not display third-party advertisements, and we do not embed behavioral analytics or
+          cross-app tracking SDKs.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>2. Optional On-Device Permissions</h3>
+        <ul>
+          <li><strong>Camera &amp; Photos:</strong> Used solely if you choose to capture or select a custom Scholar Profile avatar or gallery banner. Images remain strictly on your device.</li>
+          <li><strong>Microphone &amp; Speech Recognition:</strong> Used exclusively on-device when you tap <em>Say It Aloud</em> in Everyday Action Words to practice pronunciation. Audio is never uploaded to Aegolius servers.</li>
+          <li><strong>Notifications:</strong> Used solely if you opt in to local Daily Study Reminders in Settings. All reminders are scheduled locally on your iPhone.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>3. When Aegolius Goes Online</h3>
+        <p>
+          The dictionary, the quizzes, the Scholar dossiers and the built-in History+ editions work offline.
+          While you are online, the app also uses two services:
+        </p>
+        <ul>
+          <li><strong>Wikipedia:</strong> Words you type into the search of History+ or Scholar are sent to Wikipedia, which returns matching articles. Opening or refreshing a Wikipedia article loads its text and pictures from Wikipedia. See the <a class="inline" href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" target="_blank" rel="noopener">Wikimedia Foundation Privacy Policy</a>.</li>
+          <li><strong>Apple Maps:</strong> The World History Map loads its map images from Apple Maps. The places and their texts are stored in the app. See <a class="inline" href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.</li>
+        </ul>
+        <p>
+          As with any website, these services see your IP address. Aegolius sends them nothing about you or your progress.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>4. Subscriptions &amp; Billing</h3>
+        <p>
+          All subscriptions (Standard Monthly, Aegolius Pro Monthly, and Aegolius Pro Annual) and 7-day free
+          introductory offers are processed securely by Apple via StoreKit 2. Aegolius never receives your
+          payment card details or Apple Account credentials.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>5. Children's Privacy &amp; Data Deletion</h3>
+        <p>
+          Because Aegolius does not collect or transmit personal user data to remote servers, you remain
+          in complete control of your information. You may clear your journal or study data inside the
+          app or delete all local data at any time by uninstalling Aegolius from your device.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>6. Contact</h3>
+        <p>
+          If you have any questions about this Privacy Policy, please contact us at
+          <a class="inline" href="mailto:aegoliusoffice@gmail.com">aegoliusoffice@gmail.com</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- TERMS SECTION -->
+    <section id="terms">
+      <h2>Terms of Use</h2>
+      <div class="card">
+        <h3>Standard Apple EULA &amp; Auto-Renewable Subscriptions</h3>
+        <p>
+          Use of Aegolius: Dictionary &amp; Quiz is governed by Apple's Standard Licensed Application End
+          User License Agreement (EULA):
+          <a class="inline" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">
+            apple.com/legal/internet-services/itunes/dev/stdeula/
+          </a>.
+        </p>
+        <p>
+          Payment for auto-renewable subscriptions is charged to your Apple Account at confirmation of
+          purchase (or at the end of the 7-day free trial for eligible new subscribers). Subscriptions automatically
+          renew unless canceled at least 24 hours before the end of the current billing period in your
+          Apple Account Settings.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Aegolius: Dictionary &amp; Quiz. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
